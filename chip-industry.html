@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>芯片行业全景分析 - 类型洞察与对比</title>
+    <link rel="stylesheet" href="chip-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🔬 芯片行业全景</h1>
+            <ul class="nav-menu">
+                <li><a href="#overview">概览</a></li>
+                <li><a href="#types">芯片类型</a></li>
+                <li><a href="#comparison">对比分析</a></li>
+                <li><a href="#insights">行业洞察</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>芯片产业全景分析</h1>
+            <p>深入了解各类芯片的技术特点、应用场景与行业趋势</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- 概览部分 -->
+        <section id="overview" class="section">
+            <h2 class="section-title">📊 产业概览</h2>
+            <div class="overview-grid">
+                <div class="stat-card">
+                    <div class="stat-number">$550B</div>
+                    <div class="stat-label">全球市场规模 (2023)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10+</div>
+                    <div class="stat-label">主要芯片类型</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3nm</div>
+                    <div class="stat-label">最先进制程工艺</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">8.8%</div>
+                    <div class="stat-label">年均增长率 (CAGR)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 芯片类型详解 -->
+        <section id="types" class="section">
+            <h2 class="section-title">🔍 芯片类型详解</h2>
+
+            <div class="chip-grid">
+                <!-- CPU -->
+                <div class="chip-card" data-type="cpu">
+                    <div class="chip-icon">🖥️</div>
+                    <h3>CPU - 中央处理器</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>通用计算、逻辑运算、程序执行</p>
+                        <p><strong>技术特点：</strong>多核心、高时钟频率、复杂指令集</p>
+                        <p><strong>主要应用：</strong>个人电脑、服务器、移动设备</p>
+                        <p><strong>代表厂商：</strong>Intel、AMD、ARM、Apple</p>
+                        <p><strong>市场规模：</strong>~$90B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">通用计算</span>
+                        <span class="tag">高性能</span>
+                        <span class="tag">成熟市场</span>
+                    </div>
+                </div>
+
+                <!-- GPU -->
+                <div class="chip-card" data-type="gpu">
+                    <div class="chip-icon">🎮</div>
+                    <h3>GPU - 图形处理器</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>并行计算、图形渲染、AI训练</p>
+                        <p><strong>技术特点：</strong>大规模并行架构、高内存带宽</p>
+                        <p><strong>主要应用：</strong>游戏、AI/ML、数据中心、加密货币</p>
+                        <p><strong>代表厂商：</strong>NVIDIA、AMD、Intel</p>
+                        <p><strong>市场规模：</strong>~$50B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">并行计算</span>
+                        <span class="tag">AI加速</span>
+                        <span class="tag">高增长</span>
+                    </div>
+                </div>
+
+                <!-- FPGA -->
+                <div class="chip-card" data-type="fpga">
+                    <div class="chip-icon">⚙️</div>
+                    <h3>FPGA - 可编程门阵列</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>可重配置逻辑、硬件加速</p>
+                        <p><strong>技术特点：</strong>可编程、低延迟、灵活性高</p>
+                        <p><strong>主要应用：</strong>通信设备、工业控制、原型验证</p>
+                        <p><strong>代表厂商：</strong>Xilinx (AMD)、Intel (Altera)、Lattice</p>
+                        <p><strong>市场规模：</strong>~$9B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">可编程</span>
+                        <span class="tag">灵活</span>
+                        <span class="tag">小众市场</span>
+                    </div>
+                </div>
+
+                <!-- ASIC -->
+                <div class="chip-card" data-type="asic">
+                    <div class="chip-icon">💎</div>
+                    <h3>ASIC - 专用集成电路</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>特定任务专用、极致优化</p>
+                        <p><strong>技术特点：</strong>高效能、低功耗、不可更改</p>
+                        <p><strong>主要应用：</strong>加密货币挖矿、AI推理、网络设备</p>
+                        <p><strong>代表厂商：</strong>Bitmain、Google (TPU)、各代工厂</p>
+                        <p><strong>市场规模：</strong>~$25B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">专用优化</span>
+                        <span class="tag">高效能</span>
+                        <span class="tag">定制化</span>
+                    </div>
+                </div>
+
+                <!-- DSP -->
+                <div class="chip-card" data-type="dsp">
+                    <div class="chip-icon">📡</div>
+                    <h3>DSP - 数字信号处理器</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>信号处理、实时计算</p>
+                        <p><strong>技术特点：</strong>高速运算、低延迟、专用指令</p>
+                        <p><strong>主要应用：</strong>音频处理、通信基站、雷达系统</p>
+                        <p><strong>代表厂商：</strong>Texas Instruments、Analog Devices、NXP</p>
+                        <p><strong>市场规模：</strong>~$12B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">信号处理</span>
+                        <span class="tag">实时性</span>
+                        <span class="tag">专业领域</span>
+                    </div>
+                </div>
+
+                <!-- MCU -->
+                <div class="chip-card" data-type="mcu">
+                    <div class="chip-icon">🤖</div>
+                    <h3>MCU - 微控制器</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>嵌入式控制、外设集成</p>
+                        <p><strong>技术特点：</strong>低功耗、高集成度、成本低</p>
+                        <p><strong>主要应用：</strong>IoT设备、汽车电子、家电控制</p>
+                        <p><strong>代表厂商：</strong>STM、NXP、Microchip、Renesas</p>
+                        <p><strong>市场规模：</strong>~$28B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">嵌入式</span>
+                        <span class="tag">低功耗</span>
+                        <span class="tag">大批量</span>
+                    </div>
+                </div>
+
+                <!-- SoC -->
+                <div class="chip-card" data-type="soc">
+                    <div class="chip-icon">📱</div>
+                    <h3>SoC - 系统级芯片</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>整合多种功能、完整系统</p>
+                        <p><strong>技术特点：</strong>高集成度、异构计算、低功耗</p>
+                        <p><strong>主要应用：</strong>智能手机、平板、智能穿戴</p>
+                        <p><strong>代表厂商：</strong>Qualcomm、Apple、MediaTek、Samsung</p>
+                        <p><strong>市场规模：</strong>~$120B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">高集成</span>
+                        <span class="tag">移动优先</span>
+                        <span class="tag">主流市场</span>
+                    </div>
+                </div>
+
+                <!-- 存储芯片 -->
+                <div class="chip-card" data-type="memory">
+                    <div class="chip-icon">💾</div>
+                    <h3>存储芯片 - Memory</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>数据存储、快速读写</p>
+                        <p><strong>技术特点：</strong>DRAM、NAND Flash、SRAM等多种类型</p>
+                        <p><strong>主要应用：</strong>所有电子设备的数据存储</p>
+                        <p><strong>代表厂商：</strong>Samsung、SK Hynix、Micron、Kioxia</p>
+                        <p><strong>市场规模：</strong>~$130B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">存储</span>
+                        <span class="tag">大宗商品</span>
+                        <span class="tag">周期性</span>
+                    </div>
+                </div>
+
+                <!-- 模拟芯片 -->
+                <div class="chip-card" data-type="analog">
+                    <div class="chip-icon">📈</div>
+                    <h3>模拟芯片 - Analog IC</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>信号转换、电源管理</p>
+                        <p><strong>技术特点：</strong>连续信号处理、精密模拟设计</p>
+                        <p><strong>主要应用：</strong>传感器、电源、音频、射频</p>
+                        <p><strong>代表厂商：</strong>Texas Instruments、Analog Devices、Infineon</p>
+                        <p><strong>市场规模：</strong>~$70B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">模拟信号</span>
+                        <span class="tag">稳定市场</span>
+                        <span class="tag">技术壁垒</span>
+                    </div>
+                </div>
+
+                <!-- 射频芯片 -->
+                <div class="chip-card" data-type="rf">
+                    <div class="chip-icon">📶</div>
+                    <h3>射频芯片 - RF IC</h3>
+                    <div class="chip-description">
+                        <p><strong>核心功能：</strong>无线通信、信号收发</p>
+                        <p><strong>技术特点：</strong>高频处理、低噪声、高线性度</p>
+                        <p><strong>主要应用：</strong>5G通信、WiFi、蓝牙、卫星通信</p>
+                        <p><strong>代表厂商：</strong>Qualcomm、Skyworks、Qorvo、Broadcom</p>
+                        <p><strong>市场规模：</strong>~$22B/年</p>
+                    </div>
+                    <div class="chip-tags">
+                        <span class="tag">无线通信</span>
+                        <span class="tag">5G驱动</span>
+                        <span class="tag">高频技术</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 对比分析 -->
+        <section id="comparison" class="section">
+            <h2 class="section-title">⚖️ 多维度对比分析</h2>
+
+            <div class="comparison-controls">
+                <label>选择对比维度：</label>
+                <select id="comparisonView">
+                    <option value="general">综合对比</option>
+                    <option value="performance">性能特性</option>
+                    <option value="market">市场分析</option>
+                    <option value="technical">技术特点</option>
+                </select>
+            </div>
+
+            <!-- 综合对比表 -->
+            <div class="table-container" id="generalTable">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>芯片类型</th>
+                            <th>灵活性</th>
+                            <th>性能效率</th>
+                            <th>开发成本</th>
+                            <th>开发周期</th>
+                            <th>功耗</th>
+                            <th>应用范围</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>CPU</strong></td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                            <td>⭐⭐⭐</td>
+                            <td>低</td>
+                            <td>短</td>
+                            <td>中-高</td>
+                            <td>极广</td>
+                        </tr>
+                        <tr>
+                            <td><strong>GPU</strong></td>
+                            <td>⭐⭐⭐⭐</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                            <td>中</td>
+                            <td>中</td>
+                            <td>高</td>
+                            <td>广</td>
+                        </tr>
+                        <tr>
+                            <td><strong>FPGA</strong></td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                            <td>⭐⭐⭐⭐</td>
+                            <td>中-高</td>
+                            <td>中</td>
+                            <td>中</td>
+                            <td>中</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ASIC</strong></td>
+                            <td>⭐</td>
+                            <td>⭐⭐⭐⭐⭐</td>
+                            <td>极高</td>
+                            <td>长</td>
+                            <td>极低</td>
+                            <td>窄</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DSP</strong></td>
+                            <td>⭐⭐⭐</td>
+                            <td>⭐⭐⭐⭐</td>
+                            <td>低-中</td>
+                            <td>短-中</td>
+                            <td>低-中</td>
+                            <td>中</td>
+                        </tr>
+                        <tr>
+                            <td><strong>MCU</strong></td>
+                            <td>⭐⭐⭐⭐</td>
+                            <td>⭐⭐</td>
+                            <td>低</td>
+                            <td>短</td>
+                            <td>极低</td>
+                            <td>广</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SoC</strong></td>
+                            <td>⭐⭐⭐</td>
+                            <td>⭐⭐⭐⭐</td>
+                            <td>高</td>
+                            <td>长</td>
+                            <td>低-中</td>
+                            <td>广</td>
+                        </tr>
+                        <tr>
+                            <td><strong>存储芯片</strong></td>
+                            <td>⭐</td>
+                            <td>⭐⭐⭐</td>
+                            <td>极高</td>
+                            <td>长</td>
+                            <td>低-中</td>
+                            <td>极广</td>
+                        </tr>
+                        <tr>
+                            <td><strong>模拟芯片</strong></td>
+                            <td>⭐⭐⭐</td>
+                            <td>⭐⭐⭐⭐</td>
+                            <td>高</td>
+                            <td>长</td>
+                            <td>低</td>
+                            <td>广</td>
+                        </tr>
+                        <tr>
+                            <td><strong>射频芯片</strong></td>
+                            <td>⭐⭐</td>
+                            <td>⭐⭐⭐⭐</td>
+                            <td>高</td>
+                            <td>长</td>
+                            <td>低-中</td>
+                            <td>中</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 关键差异对比 -->
+            <div class="differences-grid">
+                <div class="difference-card">
+                    <h4>🎯 核心差异</h4>
+                    <ul>
+                        <li><strong>通用 vs 专用：</strong>CPU/GPU通用性强，ASIC/DSP高度专用化</li>
+                        <li><strong>灵活性：</strong>FPGA可重编程，ASIC一旦制造无法更改</li>
+                        <li><strong>性能功耗比：</strong>ASIC最优，CPU最通用但效率较低</li>
+                        <li><strong>开发门槛：</strong>MCU门槛低，SoC/ASIC需要大量资金和技术</li>
+                    </ul>
+                </div>
+
+                <div class="difference-card">
+                    <h4>💰 成本结构</h4>
+                    <ul>
+                        <li><strong>NRE成本：</strong>ASIC > SoC > FPGA > CPU/MCU</li>
+                        <li><strong>单位成本：</strong>大规模量产后ASIC单价最低</li>
+                        <li><strong>研发投入：</strong>先进制程芯片需数十亿美元投资</li>
+                        <li><strong>迭代成本：</strong>软件可编程芯片迭代成本低</li>
+                    </ul>
+                </div>
+
+                <div class="difference-card">
+                    <h4>🚀 应用场景</h4>
+                    <ul>
+                        <li><strong>通用计算：</strong>CPU主导，服务器、PC、移动设备</li>
+                        <li><strong>AI/ML：</strong>GPU、TPU(ASIC)、专用AI芯片</li>
+                        <li><strong>嵌入式：</strong>MCU、DSP在IoT和工控领域</li>
+                        <li><strong>通信：</strong>射频芯片、基带SoC、DSP</li>
+                    </ul>
+                </div>
+
+                <div class="difference-card">
+                    <h4>📊 市场特征</h4>
+                    <ul>
+                        <li><strong>市场集中度：</strong>CPU/GPU高度集中，MCU较分散</li>
+                        <li><strong>周期性：</strong>存储芯片周期性强，模拟芯片相对稳定</li>
+                        <li><strong>增长驱动：</strong>AI推动GPU/ASIC，5G推动射频芯片</li>
+                        <li><strong>地域分布：</strong>设计集中在美国，制造集中在东亚</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 行业洞察 -->
+        <section id="insights" class="section">
+            <h2 class="section-title">💡 行业洞察与趋势</h2>
+
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-icon">🤖</div>
+                    <h3>AI芯片爆发增长</h3>
+                    <p>随着ChatGPT等大模型的兴起，GPU和AI专用芯片（如TPU、NPU）需求激增。NVIDIA市值突破万亿美元，成为AI时代最大赢家。预计2024-2028年AI芯片市场将保持30%+年增长率。</p>
+                    <div class="insight-stats">
+                        <span>📈 年增长率: 30-40%</span>
+                        <span>💰 市场潜力: $200B+</span>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-icon">🔬</div>
+                    <h3>先进制程竞赛</h3>
+                    <p>台积电、三星、Intel在3nm及以下制程展开激烈竞争。摩尔定律放缓，但通过GAA、chiplet等新技术继续推进。先进制程投资门槛极高，单个fab成本超过200亿美元。</p>
+                    <div class="insight-stats">
+                        <span>🏭 Fab成本: $20B+</span>
+                        <span>⚡ 制程节点: 3nm → 2nm</span>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-icon">🚗</div>
+                    <h3>汽车芯片革命</h3>
+                    <p>电动车和自动驾驶推动汽车芯片需求暴增。单车芯片价值从传统燃油车的$500增至电动车的$1500-3000。车规级芯片要求更高可靠性和安全性，形成新的市场机会。</p>
+                    <div class="insight-stats">
+                        <span>🚙 单车价值: $1500-3000</span>
+                        <span>📊 市场规模: $80B (2030)</span>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-icon">🌐</div>
+                    <h3>地缘政治影响</h3>
+                    <p>中美科技竞争加剧，芯片成为核心战场。各国推出芯片法案，投入千亿美元发展本土半导体产业。供应链安全成为战略考量，推动产业链重构。</p>
+                    <div class="insight-stats">
+                        <span>💵 政府投资: $500B+</span>
+                        <span>🌍 供应链: 区域化趋势</span>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-icon">♻️</div>
+                    <h3>Chiplet架构兴起</h3>
+                    <p>单片SoC成本和复杂度激增，chiplet（小芯片）模块化架构成为新趋势。通过先进封装技术连接多个小芯片，提高良率、降低成本、增强灵活性。</p>
+                    <div class="insight-stats">
+                        <span>📦 成本降低: 20-40%</span>
+                        <span>🔧 灵活性: 显著提升</span>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-icon">🌱</div>
+                    <h3>碳中和与绿色计算</h3>
+                    <p>数据中心能耗占全球用电量2-3%，降低芯片功耗成为重要课题。ARM架构因低功耗优势在服务器市场份额增长。新型材料（如GaN、SiC）在电源管理领域崛起。</p>
+                    <div class="insight-stats">
+                        <span>⚡ 能效提升: 2-5x</span>
+                        <span>🌿 碳减排: 战略目标</span>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-icon">🔐</div>
+                    <h3>硬件安全需求</h3>
+                    <p>网络安全威胁加剧，芯片级安全成为刚需。可信计算、安全加密协处理器、物理不可克隆功能(PUF)等技术快速发展。量子计算威胁促进后量子加密芯片研发。</p>
+                    <div class="insight-stats">
+                        <span>🛡️ 安全芯片: 快速增长</span>
+                        <span>🔒 加密需求: 持续提升</span>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-icon">📡</div>
+                    <h3>边缘计算崛起</h3>
+                    <p>5G、IoT推动计算从云端向边缘转移。低功耗、高性能的边缘AI芯片需求激增。MCU、小型SoC、专用ASIC在边缘设备中大量应用，形成千亿级市场。</p>
+                    <div class="insight-stats">
+                        <span>📱 设备数量: 500B+ (2030)</span>
+                        <span>🌟 边缘AI: 高速增长</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 未来趋势 -->
+            <div class="trends-section">
+                <h3>🔮 2024-2030 关键趋势预测</h3>
+                <div class="trends-timeline">
+                    <div class="trend-item">
+                        <div class="trend-year">2024-2025</div>
+                        <div class="trend-content">
+                            <h4>近期趋势</h4>
+                            <ul>
+                                <li>AI芯片需求持续爆发，供应紧张</li>
+                                <li>3nm制程量产，2nm研发加速</li>
+                                <li>Chiplet架构商业化应用增加</li>
+                                <li>车规级芯片短缺逐步缓解</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="trend-item">
+                        <div class="trend-year">2026-2027</div>
+                        <div class="trend-content">
+                            <h4>中期展望</h4>
+                            <ul>
+                                <li>2nm制程进入量产阶段</li>
+                                <li>量子计算芯片商业化探索</li>
+                                <li>光子计算芯片技术突破</li>
+                                <li>全自动驾驶芯片成熟落地</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="trend-item">
+                        <div class="trend-year">2028-2030</div>
+                        <div class="trend-content">
+                            <h4>长期愿景</h4>
+                            <ul>
+                                <li>埃米级制程技术探索（1nm以下）</li>
+                                <li>神经形态芯片商业化应用</li>
+                                <li>硅基光电混合芯片普及</li>
+                                <li>新材料芯片（碳纳米管、石墨烯）突破</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 投资建议 -->
+            <div class="investment-section">
+                <h3>💼 产业投资建议</h3>
+                <div class="investment-grid">
+                    <div class="investment-card hot">
+                        <h4>🔥 高增长赛道</h4>
+                        <ul>
+                            <li><strong>AI芯片：</strong>GPU、AI加速器、边缘AI芯片</li>
+                            <li><strong>汽车芯片：</strong>自动驾驶、车用SoC、功率半导体</li>
+                            <li><strong>先进封装：</strong>Chiplet、3D封装、HBM</li>
+                            <li><strong>第三代半导体：</strong>SiC、GaN功率器件</li>
+                        </ul>
+                    </div>
+
+                    <div class="investment-card stable">
+                        <h4>📊 稳健投资方向</h4>
+                        <ul>
+                            <li><strong>模拟芯片：</strong>电源管理、信号链</li>
+                            <li><strong>MCU：</strong>IoT、工业控制应用</li>
+                            <li><strong>射频芯片：</strong>5G、WiFi 6/7</li>
+                            <li><strong>存储芯片：</strong>长期需求稳定</li>
+                        </ul>
+                    </div>
+
+                    <div class="investment-card risk">
+                        <h4>⚠️ 风险提示</h4>
+                        <ul>
+                            <li><strong>周期性风险：</strong>存储芯片价格波动大</li>
+                            <li><strong>技术风险：</strong>先进制程研发不确定性</li>
+                            <li><strong>地缘风险：</strong>国际贸易限制影响</li>
+                            <li><strong>竞争风险：</strong>市场集中度高，竞争激烈</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2024 芯片行业分析 | 数据更新至 2024年1月</p>
+            <p>本页面仅供学习参考，投资需谨慎</p>
+        </div>
+    </footer>
+
+    <script src="chip-script.js"></script>
+</body>
+</html>
